@@ -1,5 +1,7 @@
 # wda-doctor
 
+English | [简体中文](README.zh-CN.md)
+
 [![tests](https://github.com/getyak/wda-doctor/actions/workflows/test.yml/badge.svg)](https://github.com/getyak/wda-doctor/actions/workflows/test.yml)
 Stop guessing why your agent can't drive a USB iPhone. `wda-doctor` is a read-only CLI that checks the usual suspects behind WebDriverAgent setups (iPhone Use, TapAcross, Appium): Xcode, `devicectl`, the configured device, the local WDA endpoint and known error strings.
 
